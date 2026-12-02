@@ -1,0 +1,83 @@
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Hello+%F0%9F%9A%80;I+am+kinghoys;Flutter+%2B+Python+%2B+Rust+Developer;Building+AI+tools+%26+mobile+apps;Welcome+to+my+universe" alt="Typing SVG" />
+</div>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/3o7TKsQ8UQ4l4LhGz6/giphy.gif" width="220" alt="UFO" />
+  <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="220" alt="Matrix rain" />
+</p>
+
+---
+
+## 🛰️ Transmission // System Status: ONLINE
+
+```bash
+$ whoami
+> kinghoys // flutter // python // rust // ai // always-building
+
+$ cat ./projects/*.md | grep -i "ai\|app\|db"
+> LawGPT • SentinAI • Neuro-Vista • hydradb • rocketride-server • MarkPro
+
+$ sudo make impact
+> permission granted ⚡
+```
+
+---
+
+## 📌 Featured Projects
+
+| Project | What it is |
+|---|---|
+| 🚀 [rocketride-server](https://github.com/kinghoys/rocketride-server) | High-performance AI pipeline engine — C++ core, 50+ Python-extensible nodes |
+| 🗄️ [hydradb](https://github.com/kinghoys/hydradb) | Fast graph database on object storage (Rust + Python) |
+| ⚖️ [LawGPT](https://github.com/kinghoys/LawGPT) | RAG-based AI attorney trained on Indian Penal Code — Streamlit + LangChain |
+| 📱 [MarkPro-Plus](https://github.com/kinghoys/MarkPro-Plus) | Flutter attendance/marks app (Kotlin, Swift, Dart) |
+| 🎨 [Design-System](https://github.com/kinghoys/Design-System) | Component library with Storybook |
+
+---
+
+## 📊 Telemetry
+
+<p align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=kinghoys&show_icons=true&theme=matrix&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kinghoys&layout=compact&theme=matrix&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kinghoys&theme=matrix&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kinghoys&theme=matrix&hide_border=true&area=true" />
+</p>
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+## 🏆 Achievements Unlocked
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=kinghoys&theme=matrix&no-frame=true&column=7&margin-w=4" />
+</p>
+
+## 🛠️ Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dart,flutter,kotlin,swift,python,rust,cpp,c,js,ts,react,nodejs,html,css,docker,git,github,figma,linux" />
+</p>
+
+## 📡 Uplink
+
+<p align="center">
+  <a href="https://github.com/kinghoys"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF41" /></a>
+  <a href="https://github.com/kinghoys?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0D1117?style=for-the-badge&logo=folder&logoColor=00FF41" /></a>
+  <a href="https://github.com/kinghoys?tab=followers"><img src="https://img.shields.io/github/followers/kinghoys?style=for-the-badge&logo=github&logoColor=00FF41&color=0D1117" /></a>
+</p>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=kinghoys&color=00FF41&style=for-the-badge&label=Visitors" alt="Profile views" />
+</div>
